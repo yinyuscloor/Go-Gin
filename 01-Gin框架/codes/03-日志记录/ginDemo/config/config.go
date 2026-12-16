@@ -6,7 +6,7 @@ const (
 	APP_SECRET = "6YJSuc50uJ18zj45"
 	API_EXPIRY = "120"
 
-	Log_FILE_PATH = "/Users/xinliangnote/go/logs"
+	Log_FILE_PATH = "."
 	LOG_FILE_NAME = "system.log"
 
 )
