@@ -28,7 +28,7 @@ func main() {
 
 	p3 := Person{Name:"Aaron", Age:32}
 	fmt.Println("p2 =", p3)
-	
+
 	//匿名结构体
 	p4 := struct {
 		Name string
@@ -37,6 +37,7 @@ func main() {
 	fmt.Println("p4 =", p4)
 }
 ```
+
 运行结果：
 
 ![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/05-结构体/5_go_1.png)
@@ -78,6 +79,7 @@ func main() {
 	fmt.Println("res2 :", res2)
 }
 ```
+
 运行结果：
 
 ![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/05-结构体/5_go_2.png)
@@ -103,7 +105,7 @@ func main() {
 	res.Code    = 200
 	res.Message = "success"
 	toJson(&res)
-	
+
 	setData(&res)
 	toJson(&res)
 }

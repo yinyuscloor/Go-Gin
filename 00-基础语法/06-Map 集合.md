@@ -35,7 +35,7 @@ func main() {
 	p5 := make(map[int]string)
 	p5[1] = "Tom"
 	fmt.Println("p5 :", p5)
-	
+
 	p6 := map[int]string{
 		1 : "Tom",
 	}
@@ -120,6 +120,7 @@ func main() {
 	fmt.Println("data :",person)
 }
 ```
+
 运行结果：
 
 ![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/06-集合/6_go_3.png)

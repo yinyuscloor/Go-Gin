@@ -115,7 +115,7 @@ val, ok := <- ch1
 val := <- ch1
 ```
 
-## 关闭 chan 
+## 关闭 chan
 
 ```
 close(chan)
@@ -127,7 +127,6 @@ close(chan)
 - 重复 close 会出现 panic
 - 只读的 chan 不能 close
 - close 以后还可以读取数据
-
 
 ## 示例
 
@@ -307,4 +306,3 @@ main end
 ```
 
 就到这吧。
-
