@@ -1,7 +1,7 @@
 package sign
 
 import (
-	"ginDemo/common/function"
+	"ginDemo/common"
 	"ginDemo/config"
 	"ginDemo/entity"
 	"github.com/gin-gonic/gin"
@@ -65,8 +65,8 @@ func verifySign(c *gin.Context) (res map[string]string, err error) {
 
 	if debug == "1" {
 		res = map[string]string{
-			"ts" : strconv.FormatInt(function.GetTimeUnix(), 10),
-			"sn" : function.CreateSign(req),
+			"ts" : strconv.FormatInt(common.GetTimeUnix(), 10),
+			"sn" : common.CreateSign(req),
 		}
 		return
 	}
@@ -81,7 +81,7 @@ func verifySign(c *gin.Context) (res map[string]string, err error) {
 	}
 
 	// 验证签名
-	if sn == "" || sn != function.CreateSign(req) {
+	if sn == "" || sn != common.CreateSign(req) {
 		err = errors.New("sn Error")
 		return
 	}
