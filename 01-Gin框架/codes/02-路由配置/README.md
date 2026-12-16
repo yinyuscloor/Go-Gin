@@ -27,7 +27,12 @@ func InitRouter(r *gin.Engine)  {
 
 ## 运行
 
-**下载源码后，请先执行 `dep ensure` 下载依赖包！**
+下载源码后，进入 `ginDemo` 目录，执行：
+
+```
+go mod tidy
+go run main.go
+```
 
 ## 效果图
 
