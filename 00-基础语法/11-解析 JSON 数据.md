@@ -4,15 +4,15 @@
 
 谈需求
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/11_go_1.jpeg)
+![](images/11_go_1.jpeg)
 
 估排期
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/11_go_2.jpeg)
+![](images/11_go_2.jpeg)
 
 开始干
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/11_go_3.jpeg)
+![](images/11_go_3.jpeg)
 
 为啥会这样，我简单总结了下：
 
@@ -32,7 +32,7 @@
 
 比如，请求了手机归属地的接口，json 数据返回如下：
 
-```
+```json
 {
     "resultcode": "200",
     "reason": "Return Successd!",
@@ -61,7 +61,7 @@ https://mholt.github.io/json-to-go/
 
 用代码实现下：
 
-```
+```go
 type MobileInfo struct {
 	Resultcode string `json:"resultcode"`
 	Reason     string `json:"reason"`
@@ -104,7 +104,7 @@ func main() {
 
 输出：
 
-```
+```shell
 200
 Return Successd!
 杭州
@@ -130,7 +130,7 @@ https://github.com/mitchellh/mapstructure
 
 看文档有一个弱类型解析的方法 `WeakDecode()`，咱们试一下：
 
-```
+```go
 type MobileInfo struct {
 	Resultcode string `json:"resultcode"`
 }
@@ -168,7 +168,7 @@ func main() {
 
 这个就不用上面的例子了，看下官方提供的例子 `Example (EmbeddedStruct)` 。
 
-```
+```go
 type Family struct {
 	LastName string
 }
@@ -202,7 +202,7 @@ func main() {
 
 输出：
 
-```
+```shell
 Mitchell
 Hashimoto
 San Francisco
@@ -211,13 +211,3 @@ San Francisco
 使用的是 mapstructure 包，struct tag 标识不要写 json，要写 mapstructure。
 
 其他情况自己探索吧，比如： `Example (Tags)`。
-
-## go-gin-api 系列文章
-
-- [7. 路由中间件 - 签名验证](https://mp.weixin.qq.com/s/0cozELotcpX3Gd6WPJiBbQ)
-- [6. 路由中间件 - Jaeger 链路追踪（实战篇）](https://mp.weixin.qq.com/s/Ea28475_UTNaM9RNfgPqJA)
-- [5. 路由中间件 - Jaeger 链路追踪（理论篇）](https://mp.weixin.qq.com/s/28UBEsLOAHDv530ePilKQA)
-- [4. 路由中间件 - 捕获异常](https://mp.weixin.qq.com/s/SconDXB_x7Gan6T0Awdh9A)
-- [3. 路由中间件 - 日志记录](https://mp.weixin.qq.com/s/eTygPXnrYM2xfrRQyfn8Tg)
-- [2. 规划项目目录和参数验证](https://mp.weixin.qq.com/s/11AuXptWGmL5QfiJArNLnA)
-- [1. 使用 go modules 初始化项目](https://mp.weixin.qq.com/s/1XNTEgZ0XGZZdxFOfR5f_A)

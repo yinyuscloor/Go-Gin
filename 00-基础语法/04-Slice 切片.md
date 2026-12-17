@@ -6,7 +6,7 @@
 
 ## 声明切片
 
-```
+```go
 //demo_7.go
 package main
 
@@ -37,11 +37,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/04-切片/4_go_1.png)
+![](images/04-切片/4_go_1.png)
 
 ## 截取切片
 
-```
+```go
 //demo_8.go
 package main
 
@@ -68,11 +68,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/04-切片/4_go_2.png)
+![](images/04-切片/4_go_2.png)
 
 ## 追加切片
 
-```
+```go
 //demo_9.go
 package main
 
@@ -100,13 +100,13 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/04-切片/4_go_3.png)
+![](images/04-切片/4_go_3.png)
 
 append 时，容量不够需要扩容时，cap 会翻倍。
 
 ## 删除切片
 
-```
+```go
 //demo_10.go
 package main
 
@@ -132,4 +132,4 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/04-切片/4_go_4.png)
+![](images/04-切片/4_go_4.png)

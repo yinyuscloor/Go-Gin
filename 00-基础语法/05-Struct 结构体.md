@@ -4,7 +4,7 @@
 
 ## 声明结构体
 
-```
+```go
 //demo_11.go
 package main
 
@@ -40,11 +40,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/05-结构体/5_go_1.png)
+![](images/05-结构体/5_go_1.png)
 
 ## 生成 JSON
 
-```
+```go
 //demo_12.go
 package main
 
@@ -82,11 +82,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/05-结构体/5_go_2.png)
+![](images/05-结构体/5_go_2.png)
 
 ## 改变数据
 
-```
+```go
 //demo_13.go
 package main
 
@@ -126,4 +126,4 @@ func toJson (res *Result) {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/05-结构体/5_go_3.png)
+![](images/05-结构体/5_go_3.png)

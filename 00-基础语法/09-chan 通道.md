@@ -10,7 +10,7 @@ chan 可以理解为队列，遵循先进先出的规则。
 
 举个例子：
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 
@@ -24,7 +24,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 main end
 ```
@@ -51,7 +51,7 @@ main 函数是一个主线程，是因为主线程执行太快了，子线程还
 
 现在让主线程休眠 1 秒钟，再试试。
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 
@@ -67,7 +67,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 goroutine
 main end
@@ -79,7 +79,7 @@ main end
 
 ## 声明 chan
 
-```
+```go
 // 声明不带缓冲的通道
 ch1 := make(chan string)
 
@@ -101,7 +101,7 @@ ch4 := make(chan<- string)
 
 ## 写入 chan
 
-```
+```go
 ch1 := make(chan string, 10)
 
 ch1 <- "a"
@@ -109,7 +109,7 @@ ch1 <- "a"
 
 ## 读取 chan
 
-```
+```go
 val, ok := <- ch1
 // 或
 val := <- ch1
@@ -117,7 +117,7 @@ val := <- ch1
 
 ## 关闭 chan
 
-```
+```go
 close(chan)
 ```
 
@@ -130,7 +130,7 @@ close(chan)
 
 ## 示例
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 	ch := make(chan string)
@@ -145,7 +145,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 fatal error: all goroutines are asleep - deadlock!
 ```
@@ -158,7 +158,7 @@ What ? 这是为啥，刚开始就出师不利呀？
 
 声明一个有缓冲的 chan。
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 	ch := make(chan string, 1)
@@ -173,14 +173,14 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 main end
 ```
 
 为啥没有输出 a , 和前面一样，主线程执行太快了，加个休眠 1 秒钟，再试试。
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 	ch := make(chan string, 1)
@@ -196,7 +196,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 a
 main end
@@ -206,7 +206,7 @@ main end
 
 再看一个例子：
 
-```
+```go
 func main() {
 	fmt.Println("main start")
 	ch := make(chan string)
@@ -224,7 +224,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 a
 main end
@@ -232,7 +232,7 @@ main end
 
 再看一个例子：
 
-```
+```go
 func producer(ch chan string) {
 	fmt.Println("producer start")
 	ch <- "a"
@@ -254,7 +254,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 producer start
 main end
@@ -264,7 +264,7 @@ main end
 
 再看一个例子：
 
-```
+```go
 func producer(ch chan string) {
 	fmt.Println("producer start")
 	ch <- "a"
@@ -294,7 +294,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main start
 producer start
 producer end

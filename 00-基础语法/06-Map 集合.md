@@ -6,7 +6,7 @@ Map 集合中的 key / value 可以是任意类型，但所有的 key 必须属�
 
 ## 声明 Map
 
-```
+```go
 //demo_14.go
 package main
 
@@ -45,11 +45,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/06-集合/6_go_1.png)
+![](images/06-集合/6_go_1.png)
 
 ## 生成 JSON
 
-```
+```go
 //demo_15.go
 package main
 
@@ -92,11 +92,11 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/06-集合/6_go_2.png)
+![](images/06-集合/6_go_2.png)
 
 ## 编辑和删除
 
-```
+```go
 //demo_16.go
 package main
 
@@ -123,4 +123,4 @@ func main() {
 
 运行结果：
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/06-集合/6_go_3.png)
+![](images/06-集合/6_go_3.png)

@@ -8,7 +8,7 @@ defer 函数大家肯定都用过，它在声明时不会立刻去执行，而�
 
 咱们先从一道题开始，一起来感受下 ...
 
-```
+```go
 func calc(index string, a, b int) int {
 	ret := a + b
 	fmt.Println(index, a, b, ret)
@@ -29,13 +29,13 @@ func main() {
 
 ...
 
-![](https://github.com/xinliangnote/Go/blob/master/00-基础语法/images/10_go_1.jpeg)
+![](images/10_go_1.jpeg)
 
 接下来，先容我分享几个小例子，再进行作答。
 
 ## 执行顺序
 
-```
+```go
 func main() {
 
 	defer fmt.Println("1")
@@ -48,7 +48,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main
 3
 2
@@ -59,7 +59,7 @@ main
 
 ## 闭包
 
-```
+```go
 func main() {
 
 	var a = 1
@@ -75,14 +75,14 @@ func main() {
 
 输出：
 
-```
+```shell
 main
 3
 ```
 
 稍微修改一下，再看看：
 
-```
+```go
 func main() {
 	var a = 1
 	var b = 2
@@ -99,7 +99,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main
 4
 ```
@@ -108,7 +108,7 @@ main
 
 稍微再修改一下，再看看：
 
-```
+```go
 func main() {
 	var a = 1
 	var b = 2
@@ -125,7 +125,7 @@ func main() {
 
 输出：
 
-```
+```shell
 main
 3
 ```
@@ -144,7 +144,7 @@ main
 
 #### 一
 
-```
+```go
 func t1() int {
 	a := 1
 	defer func() {
@@ -158,7 +158,7 @@ func t1() int {
 
 #### 二
 
-```
+```go
 func t2() (a int) {
 	defer func() {
 		a++
@@ -171,7 +171,7 @@ func t2() (a int) {
 
 #### 三
 
-```
+```go
 func t3() (b int) {
 	a := 1
 	defer func() {
@@ -185,7 +185,7 @@ func t3() (b int) {
 
 #### 四
 
-```
+```go
 func t4() (a int) {
 	defer func(a int) {
 		a++
@@ -200,7 +200,7 @@ func t4() (a int) {
 
 ## os.Exit
 
-```
+```go
 func main() {
 	defer fmt.Println("1")
 	fmt.Println("main")
@@ -214,7 +214,7 @@ func main() {
 
 ## 不同协程
 
-```
+```go
 func main() {
 	GoA()
 	time.Sleep(1 * time.Second)
@@ -248,7 +248,7 @@ func GoB() {
 
 先列出答案：
 
-```
+```shell
 B 1 2 3
 D 3 2 5
 C 3 5 8
@@ -257,7 +257,7 @@ A 1 3 4
 
 其实上面那道题，可以拆解为：
 
-```
+```go
 func calc(index string, a, b int) int {
 	ret := a + b
 	fmt.Println(index, a, b, ret)
@@ -291,13 +291,3 @@ func main() {
 执行到 A 时，输出：A 1 3 4
 
 到这，基本上 defer 就清楚了，大家可以根据自己的理解去记忆。
-
-## go-gin-api 系列文章
-
-- [7. 路由中间件 - 签名验证](https://mp.weixin.qq.com/s/0cozELotcpX3Gd6WPJiBbQ)
-- [6. 路由中间件 - Jaeger 链路追踪（实战篇）](https://mp.weixin.qq.com/s/Ea28475_UTNaM9RNfgPqJA)
-- [5. 路由中间件 - Jaeger 链路追踪（理论篇）](https://mp.weixin.qq.com/s/28UBEsLOAHDv530ePilKQA)
-- [4. 路由中间件 - 捕获异常](https://mp.weixin.qq.com/s/SconDXB_x7Gan6T0Awdh9A)
-- [3. 路由中间件 - 日志记录](https://mp.weixin.qq.com/s/eTygPXnrYM2xfrRQyfn8Tg)
-- [2. 规划项目目录和参数验证](https://mp.weixin.qq.com/s/11AuXptWGmL5QfiJArNLnA)
-- [1. 使用 go modules 初始化项目](https://mp.weixin.qq.com/s/1XNTEgZ0XGZZdxFOfR5f_A)
