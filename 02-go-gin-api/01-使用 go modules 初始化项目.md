@@ -4,7 +4,7 @@
 
 为什么是开箱即用，它会集成哪些功能？
 
-![](https://github.com/xinliangnote/Go/blob/master/03-go-gin-api%20%5B文档%5D/images/1_api_1.png)
+![](images/1_api_1.png)
 
 以上功能点，都是常用的，后期可能还会增加。
 
@@ -48,12 +48,11 @@ go 1.12
 
 到这，go mod 初始化就完成，接下来添加依赖包 - gin。
 
-
 ## 添加依赖包
 
 在目录中创建一个 `main.go` 的文件，放上如下代码：
 
-```
+```go
 package main
 
 import "github.com/gin-gonic/gin"
@@ -101,7 +100,7 @@ require github.com/gin-gonic/gin v1.4.0
 
 在这里编辑器需要设置一下，如图：
 
-![](https://github.com/xinliangnote/Go/blob/master/03-go-gin-api%20%5B文档%5D/images/1_api_2.png)
+![](images/1_api_2.png)
 
 点击 Apply 和 OK 即可。
 
@@ -139,7 +138,6 @@ go mod vendor
 
 打印模块依赖图。
 
-
 其他命令，可以执行 `go mod` ，查看即可。
 
 ## 小结
@@ -150,9 +148,3 @@ go mod vendor
 - GoLand 编辑器使用 go modules。
 
 今天就到这了，下一篇文章开始搭建 API 项目了，写参数验证。
-
-## 源码地址
-
-https://github.com/xinliangnote/go-gin-api
-
-
